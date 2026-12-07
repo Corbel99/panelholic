@@ -1,6 +1,6 @@
-# ShelfKeeper — Stage 1 Report
+# Panelholic — Stage 1 Report
 
-*Comic & BD collection manager*
+*For comic and BD addicts*
 
 🇬🇧 **English** | 🇫🇷 [Français](README.fr.md)
 
@@ -145,8 +145,8 @@ Each idea is scored from 1 to 5 per criterion. Higher is better (for risks, 5 = 
 ### Reasons for Rejection
 
 - **Metal Panini album**: closer to a game than a tool, with a large amount of content to write (the history of dozens of subgenres) and a dependency on a streaming service.
-- **Game master platform**: too ambitious for a solo project within the timeframe (real-time features, maps, AI), in a market already served by established tools.
-- **Accessible places directory**: duplicates an existing public service (Acceslibre) until its added value is defined, and would require prior research with the people concerned.
+- **Game master platform**: too ambitious for a solo project within the timeframe (real-time features, maps, AI). In a market served by established, feature-rich tools, standing out would require even more advanced features.
+- **Accessible places directory**: duplicates a free public service (Acceslibre), with no added value identified at this stage. Finding one would require prior research with the people concerned, a field I don't know well enough yet.
 
 The ideas not selected may be developed later as personal projects.
 
@@ -183,6 +183,16 @@ It received the highest score in the evaluation (21/25). It is the most balanced
 - **RNCP coverage (4/5)**: it involves front-end, back-end and a relational database.
 - **Risks (3/5)**: the main risk, data availability, is mitigated by manual input.
 
+### Competition and Positioning
+
+Collection management apps already exist, some of them dedicated to comics and BD: **BDGest**, **Bubble**, **BDovore**, as well as general-purpose collection managers. They are mostly built around **catalogues and lists** (album search, detail pages, community, online purchase). I have used BDGest myself as a collector.
+
+**What sets this project apart:**
+- **A visual-first experience**: the collection is displayed like a real bookshelf, with book spines and missing volumes shown as transparent. The state of a series is clear at a glance, without reading a list.
+- **Designed for in-store use**: a mobile-first design to quickly answer "do I already own this one?" in front of a shelf.
+- **Simplicity**: the MVP focuses on the essentials (your collection and what's missing), with no community catalogue or sales.
+- **An interface designed by an artist**, with a carefully crafted visual identity.
+
 ### Key Features and SMART Objectives
 
 1. **User account**: by **the end of December 2026**, a user can sign up, log in and log out securely (hashed password, validation of all inputs). Each user can only access their own collection.
@@ -216,6 +226,7 @@ Late February – March 2027: testing, fixes, and writing the RNCP project repor
 | **Dependency on external APIs**: rate limits, outages, terms of use (non-commercial use only for Comic Vine). | Store already-fetched results in a NoSQL database (cache) to avoid calling the API every time. Respect the terms of use. |
 | **Limited time**: solo project, alongside other training projects and the search for a work-study position. | Tracking with GitHub Projects, SMART deadlines, strict scope. Any addition goes to future versions. |
 | **Technologies to deepen**: Docker and authentication already used on the HBntory project (Flask back-office with PostgreSQL), JavaScript studied. A full solo project will require going further (JavaScript server if chosen, automated tests). | Build on the HBntory experience, and learn progressively following the approach defined in the working norms. |
+| **Competition**: established apps already exist (BDGest, Bubble…). | Focus on the visual difference (bookshelf, spines, transparency) and in-store use, rather than on catalogue completeness. |
 | **Security**: common vulnerabilities (SQL injection, XSS). | Parameterized queries, validation of all inputs, following OWASP and ANSSI recommendations. |
 
 ---
@@ -226,6 +237,6 @@ Late February – March 2027: testing, fixes, and writing the RNCP project repor
 
 **The solution**: a responsive web application that displays the whole collection as a virtual library. Each series is a row of book spines, with missing volumes shown as transparent. A detailed page for each series completes the view, with information fetched automatically through APIs or entered manually.
 
-**Why this choice**: it is the highest-rated idea from the brainstorming (21/25). It is achievable alone within the training period, it comes from a problem I experience myself, and it covers the full skill set of a web developer: UI design, front-end, back-end, relational and NoSQL databases, and security.
+**Why this choice**: it is the highest-rated idea from the brainstorming (21/25). Compared with existing apps, built around catalogues and lists, it stands out through a visual library experience. It is achievable alone within the training period, it comes from a problem I experience myself, and it covers the full skill set of a web developer: UI design, front-end, back-end, relational and NoSQL databases, and security.
 
 **Potential impact**: a simple, visual tool that saves collectors time and prevents unnecessary purchases. The MVP lays a solid foundation for future features: manga support, price estimates, finding missing volumes, and social features.

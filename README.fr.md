@@ -1,6 +1,6 @@
-# ShelfKeeper — Rapport d'étape 1
+# Panelholic — Rapport d'étape 1
 
-*Gestionnaire de collections BD & comics*
+*Pour les collectionneurs accros de BD et de comics*
 
 🇬🇧 [English](README.md) | 🇫🇷 **Français**
 
@@ -145,8 +145,8 @@ Chaque idée est notée de 1 à 5 par critère. Plus la note est haute, mieux c'
 ### Raisons du rejet des autres idées
 
 - **Album Panini du metal** : plus proche du jeu que de l'outil, avec un gros travail de contenu à rédiger (histoire de dizaines de sous-genres) et une dépendance à un service d'écoute.
-- **Plateforme pour maîtres du jeu** : trop ambitieuse pour un projet solo dans le temps imparti (temps réel, cartes, IA), sur un marché déjà occupé par des outils établis.
-- **Répertoire de lieux accessibles** : fait doublon avec un service public existant (Acceslibre) tant que la valeur ajoutée n'est pas définie, et demanderait une enquête préalable auprès des personnes concernées.
+- **Plateforme pour maîtres du jeu** : trop ambitieuse pour un projet solo dans le temps imparti (temps réel, cartes, IA). Sur un marché occupé par des outils établis et très complets, se démarquer demanderait des fonctionnalités encore plus avancées.
+- **Répertoire de lieux accessibles** : fait doublon avec un service public gratuit (Acceslibre), sans valeur ajoutée identifiée à ce stade. La trouver demanderait une enquête préalable auprès des personnes concernées, un sujet que je ne connais pas encore assez.
 
 Les idées non retenues pourront être développées plus tard, comme projets personnels.
 
@@ -183,6 +183,16 @@ Elle a obtenu la meilleure note de l'évaluation (21/25). C'est l'idée la plus 
 - **Couverture RNCP (4/5)** : elle mobilise le front-end, le back-end et une base de données relationnelle.
 - **Risques (3/5)** : le principal risque, la disponibilité des données, se contourne grâce à la saisie manuelle.
 
+### Concurrence et positionnement
+
+Des applications de gestion de collections existent déjà, dont certaines dédiées à la BD : **BDGest**, **Bubble**, **BDovore**, ou des gestionnaires de collections généralistes. Elles sont surtout construites autour de **catalogues et de listes** (recherche d'albums, fiches, communauté, achat en ligne). J'ai moi-même utilisé BDGest en tant que collectionneur.
+
+**Ce qui distingue ce projet :**
+- **Une expérience visuelle avant tout** : la collection s'affiche comme une vraie étagère, avec les tranches des tomes et les manquants en transparence. On comprend l'état d'une série en un coup d'œil, sans lire de liste.
+- **Pensée pour l'usage en boutique** : conception mobile first, pour répondre vite à la question « est-ce que je l'ai déjà ? » devant un rayon.
+- **La simplicité** : le MVP se concentre sur l'essentiel (sa collection et ses manquants), sans catalogue communautaire ni vente.
+- **Une interface conçue par un artiste**, avec une direction graphique travaillée.
+
 ### Fonctionnalités clés et objectifs SMART
 
 1. **Compte utilisateur** : d'ici **fin décembre 2026**, un utilisateur peut créer un compte, se connecter et se déconnecter de façon sécurisée (mot de passe chiffré, vérification de toutes les entrées). Chaque utilisateur n'accède qu'à sa propre collection.
@@ -216,6 +226,7 @@ Fin février – mars 2027 : tests, corrections et rédaction du dossier de proj
 | **Dépendance aux API externes** : limites d'appels, panne, conditions d'utilisation (usage non commercial pour Comic Vine). | Garder en mémoire les résultats déjà récupérés dans une base NoSQL (cache), pour ne pas rappeler l'API à chaque fois. Respecter les conditions d'utilisation. |
 | **Temps limité** : projet solo, en parallèle des autres projets de la formation et de la recherche d'alternance. | Suivi sur GitHub Projects, échéances SMART, périmètre strict. Tout ajout passe dans les versions futures. |
 | **Technologies à approfondir** : Docker et l'authentification déjà pratiqués sur le projet HBntory (back-office en Flask avec PostgreSQL), JavaScript étudié. Un projet complet en solo demandera d'aller plus loin (serveur JavaScript si ce choix est retenu, tests automatisés). | S'appuyer sur l'expérience HBntory, et approfondir au fur et à mesure en appliquant la démarche définie dans les règles de travail. |
+| **Concurrence** : des applications établies existent déjà (BDGest, Bubble…). | Miser sur la différence visuelle (étagère, tranches, transparence) et l'usage en boutique, plutôt que sur l'exhaustivité du catalogue. |
 | **Sécurité** : failles classiques (injection SQL, XSS). | Requêtes paramétrées, validation de toutes les entrées, suivi des recommandations OWASP et ANSSI. |
 
 ---
@@ -226,6 +237,6 @@ Fin février – mars 2027 : tests, corrections et rédaction du dossier de proj
 
 **La solution** : une application web responsive qui affiche toute la collection sous forme de bibliothèque virtuelle. Chaque série est une rangée de tranches, et les tomes manquants apparaissent en transparence. Une fiche détaillée par série complète la vue, avec des informations récupérées automatiquement par API ou saisies à la main.
 
-**Pourquoi ce choix** : c'est l'idée la mieux notée du brainstorming (21/25). Elle est faisable seul dans le temps de la formation, elle part d'un problème que je vis moi-même, et elle mobilise l'ensemble des compétences d'un développeur web : maquettage, front-end, back-end, base de données relationnelle et NoSQL, sécurité.
+**Pourquoi ce choix** : c'est l'idée la mieux notée du brainstorming (21/25). Face aux applications existantes, centrées sur des catalogues et des listes, elle se démarque par une expérience visuelle de bibliothèque. Elle est faisable seul dans le temps de la formation, elle part d'un problème que je vis moi-même, et elle mobilise l'ensemble des compétences d'un développeur web : maquettage, front-end, back-end, base de données relationnelle et NoSQL, sécurité.
 
 **Impact potentiel** : un outil simple et visuel qui fait gagner du temps aux collectionneurs et leur évite des achats inutiles. Le MVP pose une base solide pour des évolutions futures : prise en charge des mangas, estimation des prix, recherche des tomes manquants, fonctions sociales.
