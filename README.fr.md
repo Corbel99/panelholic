@@ -1,19 +1,20 @@
 # Panelholic
 
-🇬🇧 [English](README.md) | 🇫🇷 **Français**
+🇬🇧 **English** | 🇫🇷 [Français](README.fr.md)
 
-*Pour les collectionneurs accros de BD et de comics*
+*For comic and BD addicts*
 
-> Portfolio Project Holberton School — Auteur : Thomas Corbel
+> Holberton School Portfolio Project — Author: Thomas Corbel
 
-**Panelholic** est une application web responsive pour les collectionneurs de BD et de comics. Elle affiche toute la collection sous forme de bibliothèque virtuelle : chaque série est une rangée de tranches, et les tomes manquants apparaissent en transparence. On voit en un coup d'œil ce que l'on possède et ce qui manque, même debout devant un rayon.
+**Panelholic** is a responsive web application for comic and BD collectors. It displays your whole collection as a virtual bookshelf: each series is a row of book spines, and missing volumes appear as transparent, so you can see at a glance what you own and what you still need, even standing in front of a shelf.
 
 ## Documentation
 
-| Étape | Document |
+| Stage | Document |
 |---|---|
-| Stage 1 — Formation de l'équipe, brainstorming et MVP | [Rapport d'étape 1](docs/stage1-report.fr.md) |
+| Stage 1 — Team formation, brainstorming and MVP | [Stage 1 Report](docs/stage1-report.md) |
+| Stage 2 — Project planning | [Project Planning](docs/stage2-planning.md) |
 
-## État du projet
+## Status
 
-🚧 Planification en cours — le développement n'a pas encore commencé.
+🚧 Technical documentation in progress — development starts at the end of December 2026.
